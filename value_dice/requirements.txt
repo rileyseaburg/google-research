@@ -1,6 +1,6 @@
 gym==0.15.4
 mujoco-py==1.50.1.68
-numpy==1.17.3
+numpy==1.22.0
 tensorboard==2.0.1
 tensorflow==2.0.0
 tensorflow-gan==2.0.0
